@@ -1,0 +1,182 @@
+[
+  {
+    "_id": "6a096ad9fc2bf552226ce4d3",
+    "createdAt": "2026-05-17T07:14:33.217Z",
+    "updatedAt": "2026-05-17T07:14:33.217Z",
+    "slug": "sundarbans",
+    "name": "The Sundarbans",
+    "region": "Khulna Division",
+    "description": "The world's largest mangrove forest and home of the majestic Royal Bengal Tiger.",
+    "longDescription": "Spanning across Bangladesh and India, the Sundarbans is a UNESCO World Heritage site and a breathtaking labyrinth of tidal waterways, mudflats, and small islands. Floating on a luxury cruise ship through these misty channels reveals a pristine, primeval world. Visitors can trek through the dense forest, spot spotted deer, wild boars, crocodiles, and if truly fortunate, catch a glimpse of the elusive Royal Bengal Tiger.",
+    "coverImage": "https://images.unsplash.com/photo-1547471080-7cc2caa01a7e?q=80&w=1200&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1608958416769-cf77d33fc9b1?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1627894483216-2138af692e2e?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Royal Bengal Tiger Spotting",
+      "Silent Wooden Boat Canal Cruising",
+      "Wildlife Watchtower Treks",
+      "Kotka Beach Wilderness Walk"
+    ],
+    "quickFacts": {
+      "area": "10,000 sq km",
+      "distanceFromDhaka": "280 km (Transit via Jessore/Khulna)",
+      "bestTime": "Winter (November to February)"
+    },
+    "mapCoordinates": {
+      "lat": 21.9497,
+      "lng": 89.1833
+    }
+  },
+  {
+    "_id": "6a096ad9d7c3ec6a08e8f235",
+    "createdAt": "2026-05-17T07:14:33.217Z",
+    "updatedAt": "2026-05-17T07:14:33.217Z",
+    "slug": "coxs-bazar",
+    "name": "Cox's Bazar",
+    "region": "Chittagong Division",
+    "description": "The world's longest unbroken natural sandy sea beach, stretching 120 kilometers.",
+    "longDescription": "Famed for its dramatic sunset views over the Bay of Bengal, Cox's Bazar is the crown jewel of Bangladeshi tourism. Stretching over 120km of soft, golden sand, it is bordered by towering green hills on one side and warm, blue waters on the other. Beyond the main beach, nodes like Inani Beach and Himchari offer quiet rock-strewn shores, waterfalls, and high-altitude viewpoints. It is an amazing coastal paradise for surfing, seafood dining, and premium marine drives.",
+    "coverImage": "https://images.unsplash.com/photo-1589308078059-be1415eab4c3?q=80&w=1200&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1621245842827-0248f074d28d?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1616860010915-f5be89304b49?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "120km Unbroken Sandy Beach",
+      "Marine Drive Scenic Highway",
+      "Traditional Moon Boat Fishing Port",
+      "Inani Coral Reef Walk"
+    ],
+    "quickFacts": {
+      "area": "120 km shoreline",
+      "distanceFromDhaka": "390 km (Direct Flights 45 mins)",
+      "bestTime": "October to March"
+    },
+    "mapCoordinates": {
+      "lat": 21.4272,
+      "lng": 92.0058
+    }
+  },
+  {
+    "_id": "6a096ad91edc751f6511c0b0",
+    "createdAt": "2026-05-17T07:14:33.217Z",
+    "updatedAt": "2026-05-17T07:14:33.217Z",
+    "slug": "sylhet",
+    "name": "Sylhet & Sreemangal",
+    "region": "Sylhet Division",
+    "description": "Emerald green tea estates, wetlands, and torrential rain-fed waterfalls.",
+    "longDescription": "Sylhet, nestled in the northeastern corner of the country, is a region of rolling hills blanketed in lush green tea gardens. Sreemangal, the tea capital, offers silent walks through misty estates where workers pluck tea leaves under a canopy of shade trees. Sylhet is also home to Ratargul Swamp Forest (the only freshwater swamp forest in Bangladesh), Jaflong's dramatic crystal riverbed, and the deep marshes of Tanguar Haor, which host millions of migratory birds.",
+    "coverImage": "https://images.unsplash.com/photo-1590001155093-a3c66ab0c3ff?q=80&w=1200&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1596422846543-75c6fc18a523?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1626014903708-4127027668b1?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Rolling Green Tea Gardens",
+      "Ratargul Freshwater Swamp Kayaking",
+      "Lalakhal Turquoise River Boat Ride",
+      "Sreemangal 7-Layer Tea Tasting"
+    ],
+    "quickFacts": {
+      "area": "12,500 sq km",
+      "distanceFromDhaka": "240 km (Trains/Flights available)",
+      "bestTime": "Monsoon (Rain beauty) & Winter"
+    },
+    "mapCoordinates": {
+      "lat": 24.8949,
+      "lng": 91.8687
+    }
+  },
+  {
+    "_id": "6a096ad956b9e4a990aa65b8",
+    "createdAt": "2026-05-17T07:14:33.217Z",
+    "updatedAt": "2026-05-17T07:14:33.217Z",
+    "slug": "rangamati",
+    "name": "Rangamati Hill Tracts",
+    "region": "Chittagong Division",
+    "description": "Serene blue lakes, bamboo forest highlands, and rich tribal heritage.",
+    "longDescription": "Set amidst the lush green hills of the Chittagong Hill Tracts, Rangamati is located on the shores of Kaptai Lake—the largest artificial lake in Asia. With its peaceful islands, traditional handloom weaving centers, and floating markets, Rangamati feels like a separate, pristine world. The indigenous Chakma, Marma, and Tripura cultures add a beautiful depth to the landscape. Visitors can kayak on Kaptai Lake, hike to spectacular waterfalls, and stay in rustic lakefront eco-cottages.",
+    "coverImage": "https://images.unsplash.com/photo-1605649487212-47bdab064df7?q=80&w=1200&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1533105079780-92b9be482077?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Kaptai Lake Boat Cruises",
+      "Hanging Bridge Panoramic Views",
+      "Chakma Weaving Villages",
+      "Shuvolong Waterfall Hikes"
+    ],
+    "quickFacts": {
+      "area": "6,100 sq km",
+      "distanceFromDhaka": "340 km (Transit via Chittagong)",
+      "bestTime": "October to February"
+    },
+    "mapCoordinates": {
+      "lat": 22.6574,
+      "lng": 92.1798
+    }
+  },
+  {
+    "_id": "6a096ad964e1e0a7323cd1ed",
+    "createdAt": "2026-05-17T07:14:33.217Z",
+    "updatedAt": "2026-05-17T07:14:33.217Z",
+    "slug": "barisal",
+    "name": "Barisal River Delta",
+    "region": "Barisal Division",
+    "description": "The Venice of the East, famed for floating guava markets and sprawling river networks.",
+    "longDescription": "Barisal lies in the heart of the great river delta. Life here is entirely governed by water. Sprawling river networks, lush paddy fields, and historical houses form the background. The primary attraction is the floating guava markets, where hundreds of traditional wooden boats congregate in narrow canals, loaded with freshly harvested guavas. Exploring the peaceful backwaters by small wooden paddle boats gives an intimate look at authentic, slow-paced rural Bangladeshi life.",
+    "coverImage": "https://images.unsplash.com/photo-1601050690597-df056fb4ce78?q=80&w=1200&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1542856391-010fb87dcfed?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1596207891316-23851be3cc20?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "Floating Guava Market Cruises",
+      "Traditional Canal Paddling",
+      "Nipa Palm Delta Forest walks",
+      "Sprawling Waterway Labyrinths"
+    ],
+    "quickFacts": {
+      "area": "7,300 sq km",
+      "distanceFromDhaka": "180 km (Premium Overnight Rocket Steamer)",
+      "bestTime": "Monsoon (July to September for Guavas)"
+    },
+    "mapCoordinates": {
+      "lat": 22.701,
+      "lng": 90.3535
+    }
+  },
+  {
+    "_id": "6a096ad9ace98b2dea8b25d5",
+    "createdAt": "2026-05-17T07:14:33.217Z",
+    "updatedAt": "2026-05-17T07:14:33.217Z",
+    "slug": "dhaka",
+    "name": "Dhaka Heritage",
+    "region": "Dhaka Division",
+    "description": "The bustling capital of 20 million people, rich Mughal architecture, and rickshaw art.",
+    "longDescription": "Dhaka is a historic metropolis of overwhelming energy and deep heritage. Straddling the Buriganga River, Old Dhaka contains a dense maze of lanes lined with ancient spice markets, historic mosques, Armenian churches, and the majestic Lalbagh Fort—a 17th-century Mughal palace complex. Traveling through the city on a beautifully hand-painted rickshaw, capturing the fragrance of biryani, and watching the sunset over the busy river port at Sadarghat is an unforgettable sensory experience.",
+    "coverImage": "https://images.unsplash.com/photo-1567201864-473617b07e4d?q=80&w=1200&auto=format&fit=crop",
+    "gallery": [
+      "https://images.unsplash.com/photo-1609137144813-90d565610e75?q=80&w=800&auto=format&fit=crop",
+      "https://images.unsplash.com/photo-1598256989800-fe5f95da9787?q=80&w=800&auto=format&fit=crop"
+    ],
+    "highlights": [
+      "17th-century Mughal Lalbagh Fort",
+      "Sadarghat River Terminal Chaos",
+      "Ahsan Manzil Pink Palace Tours",
+      "Traditional Rickshaw Ride & Street Food"
+    ],
+    "quickFacts": {
+      "area": "300 sq km",
+      "distanceFromDhaka": "0 km (Central Hub)",
+      "bestTime": "October to March"
+    },
+    "mapCoordinates": {
+      "lat": 23.8103,
+      "lng": 90.4125
+    }
+  }
+]

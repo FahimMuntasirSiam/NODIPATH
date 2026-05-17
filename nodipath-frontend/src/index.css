@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Noto+Serif+Bengali:wght@400;500;700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* Brand Colors */
+  --color-primary:       #006A4E;   /* Bangladesh green — deep emerald */
+  --color-primary-dark:  #004D38;   /* Darker green for hover states */
+  --color-primary-light: #E6F4F0;   /* Very light green for backgrounds */
+  --color-secondary:     #F42A41;   /* Bangladesh red — urgency, badges */
+  --color-gold:          #D4A017;   /* Warm gold accent */
+  --color-gold-light:    #F5E7B2;   /* Light gold for backgrounds */
+
+  /* Backgrounds */
+  --color-bg-dark:       #0C1A14;   /* Near-black deep forest */
+  --color-bg-light:      #F7F3EE;   /* Warm cream / parchment */
+  --color-surface:       #FFFFFF;   /* Primary cards & modals */
+  --color-surface-alt:   #F0EDE8;   /* Alternate card backgrounds */
+
+  /* Typography Colors */
+  --color-text-primary:  #1A2E22;   /* Deep charcoal with forest tint */
+  --color-text-secondary:#5C6E65;   /* Muted gray-green */
+  --color-text-inverse:  #FFFFFF;   /* High-contrast text on dark backgrounds */
+  --color-text-muted:    #9AABA3;   /* Small text/placeholders */
+
+  /* Semantic Alert Tints */
+  --color-success:       #2E7D52;
+  --color-error:         #C62828;
+  --color-warning:       #E65100;
+  --color-border:        #D8E4DF;
+
+  /* Shadows */
+  --shadow-card:         0 8px 32px rgba(0, 106, 78, 0.12);
+  --shadow-hover:        0 16px 48px rgba(0, 106, 78, 0.22);
+  --shadow-nav:          0 4px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* Base Body Modifications */
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--color-bg-light);
+  color: var(--color-text-primary);
+  margin: 0;
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+/* Apply Playfair Display to Headings */
+h1, h2, h3, h4, h5, h6, .font-editorial {
+  font-family: 'Playfair Display', serif;
+}
+
+/* Custom Scrollbar for Premium Feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg-light);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-primary);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-primary-dark);
+}
+
+/* Noise overlay for dark editorial feel */
+.dark-noise-overlay {
+  position: relative;
+}
+.dark-noise-overlay::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-image: var(--bg-noise-pattern);
+  opacity: 0.04;
+  pointer-events: none;
+  z-index: 1;
+}
+
+/* Custom circular cursor tracking styles */
+.custom-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 24px;
+  background-color: rgba(0, 106, 78, 0.45);
+  border: 1px solid rgba(212, 160, 23, 0.6);
+  border-radius: 50%;
+  pointer-events: none;
+  transform: translate(-50%, -50%);
+  z-index: 9999;
+  transition: width 0.25s ease, height 0.25s ease, background-color 0.25s ease;
+}
+
+.custom-cursor.hovering {
+  width: 44px;
+  height: 44px;
+  background-color: rgba(0, 106, 78, 0.25);
+  border-color: rgba(212, 160, 23, 0.9);
+}
+
+/* Hide cursor on mobile or touchscreens */
+@media (hover: none) {
+  .custom-cursor {
+    display: none !important;
+  }
+}
+
+/* Custom transitions and utility animations */
+.transition-300 {
+  transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.clip-diagonal {
+  clip-path: polygon(0 0, 100% 0, 100% 90%, 0 100%);
+}
+
+.clip-diagonal-reverse {
+  clip-path: polygon(0 10%, 100% 0, 100% 100%, 0 100%);
+}
+
+/* Navigation Link Underline Effect */
+.nav-link-effect {
+  position: relative;
+}
+.nav-link-effect::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: var(--color-gold);
+  transform-origin: bottom center;
+  transition: transform 0.25s ease-out;
+}
+.nav-link-effect:hover::after {
+  transform: scaleX(1);
+}
